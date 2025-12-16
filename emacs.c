@@ -62,7 +62,7 @@ struct	x_ftab {
 
 /* Separator for motion */
 #define	is_mfs(c)	(!(isalnum((unsigned char)c) || \
-			c == '_' || c == '$' || c & 0x80))
+			c == '$' || c & 0x80))
 
 /* Arguments for do_complete()
  * 0 = enumerate  M-= complete as much as possible and then list
